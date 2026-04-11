@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sharath Sunil</h1>
-<h3 align="center">Cybersecurity | Development | Lifelong Learning</h3>
+<h3 align="center">Software Engineer | Cybersecurity | Lifelong Leaerner</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anonymous1846&label=Profile%20views&color=0e75b6&style=flat" alt="anonymous1846" /> </p>
 
@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **C++ and Cybersecurity**
 
-- 💬 Ask me about **Java, Cybersecurity and Python**
+- 💬 Ask me about **Java, Cybersecurity, Python, JavaScript**
 
 - 📫 How to reach me **sharath2546@gmail.com**
 
